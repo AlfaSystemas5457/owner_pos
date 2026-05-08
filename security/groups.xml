@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="access_total_pos_terminal"
+            model="res.groups">
+            <field name="name">Acceso Total a Terminal POS</field>
+        </record>
+
+        <record id="access_pos_terminal_owner"
+            model="res.groups">
+            <field name="name">Acceso a Terminal POS Propia</field>
+        </record>
+    </data>
+</odoo>

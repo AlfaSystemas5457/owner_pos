@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminales POS Propias</title>
+    <style>
+        body {
+            font-family: 'Lato', 'Helvetica', 'Arial', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #7c7bad;
+        }
+
+        h1 {
+            border-bottom: 2px solid #7c7bad;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        .oe_slogan {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Terminales POS Propias</h1>
+    <p class="text-muted">Restringe el acceso a las terminales POS por usuario.</p>
+
+    <p>Este módulo permite asignar cada terminal POS a un usuario específico
+        y controlar qué terminales puede ver cada usuario según su grupo de acceso.</p>
+
+    <h2>Características</h2>
+    <ul>
+        <li>Agrega un campo <strong>Usuario asignado</strong> en la configuración de cada terminal POS.</li>
+        <li>Agrega un campo <strong>Acceso a Terminal POS</strong> en el formulario de usuarios con dos opciones:
+            <ul>
+                <li><strong>Acceso Total a Terminal POS</strong>: el usuario puede ver y operar todas las terminales.
+                </li>
+                <li><strong>Acceso a Terminal POS Propia</strong>: el usuario solo puede ver y operar la terminal que se
+                    le ha asignado.</li>
+            </ul>
+        </li>
+        <li>Al seleccionar una opción, se asigna automáticamente el grupo de seguridad correspondiente y se remueve el
+            anterior.</li>
+    </ul>
+
+    <h2>Dependencias</h2>
+    <ul>
+        <li>point_of_sale</li>
+    </ul>
+
+    <h2>Grupos de seguridad</h2>
+    <ul>
+        <li><code>access_total_pos_terminal</code> — Acceso total a todas las terminales POS.</li>
+        <li><code>access_pos_terminal_owner</code> — Acceso solo a la terminal POS asignada.</li>
+    </ul>
+
+    <h2>Uso</h2>
+    <ol>
+        <li>Ir a <em>Punto de Venta → Configuración → Punto de Venta</em>.</li>
+        <li>Seleccionar o crear una terminal.</li>
+        <li>En el campo <strong>Usuario asignado</strong>, seleccionar el usuario propietario.</li>
+        <li>Ir a <em>Ajustes → Usuarios y Compañías → Usuarios</em>.</li>
+        <li>Seleccionar un usuario y en la pestaña <em>Preferencias</em>, elegir el tipo de acceso a terminal POS.</li>
+    </ol>
+</body>
+
+</html>

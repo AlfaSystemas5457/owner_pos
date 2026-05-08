@@ -1,0 +1,20 @@
+{
+    "name": "Terminales POS propias",
+    "version": "1.0",
+    "description": "Solo un usuario epecifico puede acceder a su propia terminal pos o si es administrador accede a todas.",
+    "summary": "Solo un usuario epecifico puede acceder a su propia terminal pos o si es administrador accede a todas.",
+    "author": "DGV",
+    # 'website': '',
+    "license": "LGPL-3",
+    "category": "Point of sale",
+    "depends": ["point_of_sale"],
+    "data": [
+        "security/groups.xml",
+        "security/ir_rule.xml",
+        "views/pos_config_views.xml",
+        "views/res_users_views.xml",
+    ],
+    "post_init_hook": "post_init_hook",
+    "auto_install": False,
+    "application": False,
+}
